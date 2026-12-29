@@ -2,11 +2,19 @@
 
 A new engine for the ZX Spectrum Next that plays your own copy of the Spectrum +3 disk of RoboCop, by Ocean Software. It reads the levels, the pictures, the texts and the sound from your disk image, and shows them in colour, with smooth scrolling and hardware sprites. The rules, the timing and the controls are those of the original, in every scene.
 
-Nothing of the original is in this program. You need the disk image.
+It is made with [SPO/OGE](https://github.com/StalePixels/SPOOGE). Nothing of the original is in this program. You need the disk image.
 
-![RoboCop against ED-209](docs/screenshots/1.png)
-![The street](docs/screenshots/2.png)
-![The building site](docs/screenshots/3.png)
+<img src="docs/screenshots/ed209.png" width="256" height="192" alt="RoboCop fires at ED-209 in an office"> <img src="docs/screenshots/street.png" width="256" height="192" alt="RoboCop in the street, with gunmen in the windows and a man with a chainsaw"> <img src="docs/screenshots/building.png" width="256" height="192" alt="RoboCop on a building site, and a man with a big gun">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [RoboCop Enhancer](https://spun.nextbestnetwork.com/catalogue/9vvgwc). On a Next with SPUN:
+
+```
+.spun get 9vvgwc
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/9vvgwc/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/robocop](https://www.stalepixels.com/dev/spooge/robocop/).
 
 ## Play
 
