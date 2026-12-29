@@ -1,0 +1,11 @@
+# The street of scene 2 at dusk: what is wall, sky and ground in one tile.
+1 0 1 plaster1
+1 1 2 plaster2
+1 1 2 plaster3
+2 1 1 plaster4
+2 2 3 plaster5
+3 2 3 plaster6
+3 3 4 plaster7
+1 1 3 city0
+2 1 3 city1
+2 2 4 city2

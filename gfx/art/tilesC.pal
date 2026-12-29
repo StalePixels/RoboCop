@@ -1,0 +1,145 @@
+# The tiles of set C, the offices, the site and the board room: R G B, 0 to 7,
+# then the name that tools/art/tiles_c.py uses. A ramp goes from dark to light.
+0 0 0 void
+7 7 7 white
+# Openings and lift shafts
+0 0 1 dark0
+1 0 0 dark1
+1 1 2 dark2
+# Dusk: the evening sky, the walls of the offices and the carpet of the board room
+1 1 2 dusk0
+1 1 2 dusk1
+1 2 3 dusk2
+2 2 3 dusk3
+3 2 3 dusk4
+4 2 3 dusk5
+5 3 3 dusk6
+6 4 3 dusk7
+# The city
+0 0 2 city0
+1 1 2 city1
+1 1 3 city2
+2 2 3 city3
+5 4 1 city4
+6 5 2 city5
+# Marble: columns, ceilings, the front of the building
+1 1 1 stone0
+2 1 1 stone1
+2 2 2 stone2
+3 3 2 stone3
+3 3 3 stone4
+4 4 3 stone5
+4 4 4 stone6
+5 5 4 stone7
+5 5 5 stone8
+# Glass
+0 1 2 glass0
+0 1 1 glass1
+1 1 2 glass2
+1 2 3 glass3
+3 4 5 glass4
+4 5 6 glass5
+# Red lead: the steel frame
+1 0 0 rust0
+2 0 0 rust1
+2 1 0 rust2
+3 1 0 rust3
+4 2 1 rust4
+5 3 1 rust5
+5 3 2 rust6
+# Bronze: columns with folds
+1 1 0 bronze0
+2 1 0 bronze1
+2 2 1 bronze2
+3 2 1 bronze3
+3 3 2 bronze4
+4 3 2 bronze5
+5 4 2 bronze6
+6 5 3 bronze7
+# Brass
+2 1 0 brass0
+3 2 0 brass1
+4 3 1 brass2
+5 4 1 brass3
+6 5 2 brass4
+7 6 4 brass5
+# Wood: walls of the board room, skirtings, crates
+1 0 0 wood0
+2 1 0 wood1
+2 1 1 wood2
+3 1 0 wood3
+3 2 1 wood4
+4 2 1 wood5
+4 3 1 wood6
+5 4 2 wood7
+# The door of the board room
+1 0 0 door0
+2 1 0 door1
+3 1 0 door2
+4 2 1 door3
+5 3 1 door4
+# Carpet of the offices
+1 1 2 carpet0
+2 2 3 carpet1
+3 3 4 carpet2
+3 4 5 carpet3
+# Fence and ground of the site
+1 1 1 fence0
+2 2 1 fence1
+2 2 2 fence2
+3 3 2 fence3
+3 3 3 fence4
+4 4 3 fence5
+1 1 1 earth0
+2 1 1 earth1
+3 2 1 earth2
+4 3 2 earth3
+5 4 3 earth4
+# Old cars
+0 0 1 car0
+1 1 1 car1
+1 2 2 car2
+2 3 2 car3
+3 4 3 car4
+4 4 3 car5
+5 5 4 car6
+# Drums
+1 1 0 drum0
+2 1 0 drum1
+3 2 0 drum2
+4 3 0 drum3
+5 4 1 drum4
+6 5 2 drum5
+# ED-209
+0 0 1 robot0
+1 1 1 robot1
+1 1 2 robot2
+2 2 3 robot3
+3 3 3 robot4
+4 4 4 robot5
+5 5 5 robot6
+6 6 6 robot7
+# Plants, steel, one red
+6 1 0 red0
+0 1 0 leaf0
+0 2 0 leaf1
+1 3 0 leaf2
+2 4 1 leaf3
+4 5 2 leaf4
+# Things to take: a dark, a middle and a light tone for each
+0 0 0 item0
+6 0 0 energy0
+7 3 2 energy1
+7 6 5 energy2
+0 4 0 pistol0
+2 7 1 pistol1
+5 7 4 pistol2
+5 4 0 fast0
+7 7 0 fast1
+7 7 4 fast2
+0 4 5 three0
+1 7 7 three1
+5 7 7 three2
+5 0 5 big0
+7 2 7 big1
+7 5 7 big2

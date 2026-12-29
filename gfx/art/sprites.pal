@@ -1,0 +1,103 @@
+# The sprites' colours: R G B, 0 to 7, then what for. 16 lines for each group.
+# Group 0: RoboCop and his big gun.
+0 0 0 clear
+0 0 1 edge
+1 1 2 steel 1
+2 2 3 steel 2
+3 3 4 steel 3
+4 4 5 steel 4
+5 5 6 steel 5
+6 6 7 steel 6
+7 7 7 glint
+4 2 1 skin shade
+6 4 2 skin
+7 5 4 skin light
+0 1 2 visor
+2 4 6 visor glint
+1 1 1 under-suit
+3 3 3 gun
+# Group 1: shots, bursts, the beam and the explosion.
+0 0 0 clear
+2 0 0 ember
+4 0 0 dark red
+6 1 0 red
+7 2 0 red orange
+7 4 0 orange
+7 5 0 amber
+7 6 1 yellow
+7 7 3 pale yellow
+7 7 7 white
+1 1 1 smoke 1
+2 2 2 smoke 2
+3 3 3 smoke 3
+4 4 4 smoke 4
+1 4 7 beam
+4 7 7 beam light
+# Group 2: the gang in red and jeans.
+0 0 0 clear
+0 0 1 edge
+0 1 3 jeans 1
+1 2 5 jeans 2
+2 4 6 jeans 3
+4 5 7 jeans 4
+4 1 1 skin shade
+6 3 2 skin
+7 5 3 skin light
+3 0 0 red 1
+5 0 0 red 2
+7 1 1 red 3
+7 7 6 white
+2 1 0 hair
+4 2 0 hair light
+4 4 4 gun
+# Group 3: the chainsaw, the runner in yellow, the biker.
+0 0 0 clear
+0 0 1 edge
+4 1 1 skin shade
+6 3 2 skin
+7 5 3 skin light
+0 2 1 green 1
+1 3 1 green 2
+3 5 2 green 3
+5 2 0 orange 1
+7 4 0 orange 2
+7 6 1 yellow
+1 1 1 steel 1
+2 2 3 steel 2
+4 4 5 steel 3
+7 7 7 steel 4
+6 0 1 red
+# Group 4: the woman and the man who holds her.
+0 0 0 clear
+1 0 1 edge
+4 1 1 skin shade
+6 3 2 skin
+7 5 4 skin light
+4 2 0 blonde 1
+6 5 1 blonde 2
+7 7 3 blonde 3
+4 0 2 pink 1
+6 1 4 pink 2
+7 4 6 pink 3
+1 1 2 leather 1
+2 2 4 leather 2
+0 2 2 trousers 1
+1 4 3 trousers 2
+3 6 4 trousers 3
+# Group 5: the men in suits, the man with the big gun, the lift's cage.
+0 0 0 clear
+0 0 1 edge
+0 1 3 navy 1
+1 2 4 navy 2
+2 3 6 navy 3
+2 2 3 grey 1
+4 4 4 grey 2
+5 5 5 grey 3
+7 7 7 grey 4
+4 1 1 skin shade
+6 3 2 skin
+7 5 4 skin light
+6 0 0 tie
+2 1 0 brown 1
+4 2 1 brown 2
+6 4 1 tan

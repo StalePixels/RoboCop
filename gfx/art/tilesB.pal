@@ -1,0 +1,141 @@
+# The tiles of set B, the drug factory and the entrance hall: R G B, 0 to 7,
+# then the name that tools/art/tiles_b.py uses. A ramp goes from dark to light.
+0 0 0 void
+7 7 7 white
+# Openings, deep shadow
+0 1 1 dark0
+1 1 1 dark1
+1 2 2 dark2
+# Wall: green stone, dirty in the factory and polished in the hall
+1 1 0 wall0
+1 2 1 wall1
+2 2 2 wall2
+2 3 2 wall3
+2 3 3 wall4
+3 4 3 wall5
+3 4 4 wall6
+4 5 4 wall7
+# Damp and slime on the wall
+1 1 1 damp0
+1 2 0 damp1
+2 2 1 damp2
+2 3 1 damp3
+# Brick
+1 0 0 brick0
+2 1 1 brick1
+3 1 1 brick2
+3 2 1 brick3
+4 2 2 brick4
+# Rust: girders
+1 0 0 rust0
+2 1 0 rust1
+3 1 0 rust2
+3 2 1 rust3
+4 2 1 rust4
+4 3 1 rust5
+5 4 2 rust6
+# Bronze: stairs, columns, frames
+1 1 0 bronze0
+2 1 0 bronze1
+2 2 1 bronze2
+3 2 1 bronze3
+3 3 2 bronze4
+4 3 2 bronze5
+5 4 2 bronze6
+6 5 3 bronze7
+# Brass: trims, lamps, letters
+2 1 0 brass0
+3 2 0 brass1
+4 3 1 brass2
+5 4 1 brass3
+6 5 2 brass4
+7 6 4 brass5
+# Wood: crates
+1 1 0 wood0
+2 1 0 wood1
+2 2 1 wood2
+3 2 1 wood3
+4 3 1 wood4
+4 3 2 wood5
+5 4 2 wood6
+6 5 3 wood7
+# Old planks before the windows
+1 1 1 plank0
+2 2 1 plank1
+2 2 2 plank2
+3 3 2 plank3
+3 3 3 plank4
+4 4 3 plank5
+5 5 4 plank6
+# Steel, painted: pipes, cabinets, the table
+0 1 1 steel0
+1 2 2 steel1
+2 3 3 steel2
+3 4 4 steel3
+4 5 4 steel4
+5 6 5 steel5
+6 7 6 steel6
+# Drums
+1 1 0 drum0
+2 1 0 drum1
+3 2 0 drum2
+4 3 0 drum3
+5 4 1 drum4
+6 5 2 drum5
+# Panels of dark green marble in the hall
+0 1 1 panel0
+0 2 1 panel1
+1 2 2 panel2
+1 3 2 panel3
+2 4 3 panel4
+3 5 4 panel5
+# Floor of the hall
+1 1 2 floor0
+2 2 2 floor1
+2 2 3 floor2
+3 3 3 floor3
+3 3 4 floor4
+4 4 4 floor5
+5 5 5 floor6
+# ED-209
+0 0 1 robot0
+1 1 1 robot1
+1 1 2 robot2
+2 2 3 robot3
+3 3 3 robot4
+4 4 4 robot5
+5 5 5 robot6
+6 6 6 robot7
+# People, plant, glass, powder
+4 2 1 skin0
+6 4 2 skin1
+7 5 4 skin2
+0 0 2 suit0
+1 1 3 suit1
+2 2 4 suit2
+6 1 0 red0
+0 1 0 leaf0
+0 2 0 leaf1
+1 3 0 leaf2
+2 4 1 leaf3
+4 5 2 leaf4
+4 5 5 snow0
+5 6 6 snow1
+6 7 7 snow2
+# Things to take: a dark, a middle and a light tone for each
+0 0 0 item0
+6 0 0 energy0
+7 3 2 energy1
+7 6 5 energy2
+0 4 0 pistol0
+2 7 1 pistol1
+5 7 4 pistol2
+5 4 0 fast0
+7 7 0 fast1
+7 7 4 fast2
+0 4 5 three0
+1 7 7 three1
+5 7 7 three2
+5 0 5 big0
+7 2 7 big1
+7 5 7 big2

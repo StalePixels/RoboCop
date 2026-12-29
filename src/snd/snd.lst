@@ -1,0 +1,5 @@
+tune.c
+speech.c
+effect.c
+../../lib/gitinit2gameshit/src/irq/sp_irq_save.c
+../../lib/gitinit2gameshit/src/irq/sp_irq_restore.c

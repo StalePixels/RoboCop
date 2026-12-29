@@ -1,0 +1,136 @@
+# The street: colours 0 to 127 of the scenes 0, 1 and 2.
+# tools/art/tiles_a.py finds a colour by its name. The order gives the index.
+0 0 0 black
+# Night: glass, doorways, alleys, asphalt
+0 0 1 night0
+1 1 1 night1
+1 1 2 night2
+1 2 2 night3
+2 2 3 night4
+2 3 4 night5
+3 4 5 night6
+# Brick: mortar, then three sorts of brick, each dark to light
+1 1 1 mortar0
+2 1 1 mortar1
+2 1 1 brickA0
+3 1 1 brickA1
+4 2 1 brickA2
+2 1 1 brickB0
+3 2 2 brickB1
+4 2 2 brickB2
+1 1 1 brickC0
+2 1 1 brickC1
+3 2 1 brickC2
+# Plaster, sky and ground: sand, dark to light
+2 1 1 plaster1
+2 2 2 plaster2
+3 2 2 plaster3
+3 2 1 plaster4
+4 3 2 plaster5
+4 3 3 plaster6
+5 4 3 plaster7
+# Concrete: kerb, ledges, the wall under the shop windows
+1 1 1 stone0
+2 1 1 stone1
+2 2 2 stone2
+3 2 2 stone3
+3 3 2 stone4
+3 3 3 stone5
+4 4 3 stone6
+5 5 4 stone7
+# Painted window frames
+2 2 1 frame0
+3 3 2 frame1
+4 4 3 frame2
+5 5 4 frame3
+# Light in the windows
+1 1 1 glow0
+2 1 1 glow1
+2 1 0 glow2
+3 2 1 glow3
+4 2 1 glow4
+5 3 1 glow5
+6 5 3 glow6
+# Iron with green paint: stairs, railings, poles
+0 1 1 iron0
+1 2 1 iron1
+2 3 2 iron2
+3 4 3 iron3
+4 5 4 iron4
+# Copper pipes
+0 1 1 pipe0
+1 2 2 pipe1
+2 3 3 pipe2
+2 4 3 pipe3
+3 5 4 pipe4
+# Old boards
+1 0 0 wood0
+2 1 0 wood1
+3 2 1 wood2
+4 2 1 wood3
+4 3 2 wood4
+# Crates
+1 1 1 crate0
+2 1 0 crate1
+3 2 1 crate2
+4 3 1 crate3
+5 4 2 crate4
+# Houses far away
+1 1 3 city0
+2 2 3 city1
+2 3 4 city2
+3 3 4 city3
+4 3 4 city4
+4 4 5 city5
+3 3 3 city6
+5 4 2 citylamp
+# Sign board and its tubes
+0 1 1 sign0
+0 2 2 sign1
+1 3 3 sign2
+2 4 4 sign3
+2 5 5 tube0
+5 7 6 tube1
+# Pink neon
+2 0 2 pink0
+3 0 2 pink1
+7 5 6 pink3
+# Orange neon
+2 1 0 amber0
+3 1 0 amber1
+7 4 1 amber2
+# Red: exit sign, telephone, petrol station
+2 0 0 red0
+3 1 1 red1
+4 1 1 red2
+5 2 1 red3
+7 2 1 red4
+# Television
+1 1 3 tv0
+1 2 4 tv1
+2 3 5 tv2
+5 6 6 tv3
+# Skin and shirt of the man at the till
+3 1 1 skin0
+5 3 2 skin1
+6 4 3 skin2
+2 3 4 shirt0
+3 4 5 shirt1
+# Rubbish
+4 4 4 paper
+2 3 2 bottle
+# Traffic lights
+7 1 0 stop
+4 3 0 wait
+1 4 2 go
+# The items
+0 2 1 green0
+0 4 1 green1
+2 6 2 green2
+4 0 0 orange0
+7 2 0 orange1
+7 5 0 orange2
+0 1 4 blue0
+0 3 6 blue1
+2 6 7 blue2
+7 7 7 white
